@@ -1083,7 +1083,7 @@ export default function TastePage() {
             defecto en toda la aplicación.
           </p>
 
-          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
             {COLOMBIA_STREAMING_PLATFORMS.map((platform) => {
               const selected = activeProviders.includes(platform.id);
               const logo = getTmdbImageUrl(platform.logoPath, "w92");

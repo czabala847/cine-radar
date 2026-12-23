@@ -134,11 +134,11 @@ export const userLibrary = pgTable("user_library", {
 export const tasteProfile = pgTable("taste_profile", {
   id: integer("id").primaryKey().default(1),
   letterboxdUsername: text("letterboxd_username"),
-  // Por defecto en Colombia: Netflix (8), Amazon Prime Video (119), Max (1899), Disney+ (337)
+  // Por defecto en Colombia: Netflix (8), Amazon Prime Video (119), Max (1899), Disney+ (337), Universal+ Amazon Channel (1889)
   activeProviders: jsonb("active_providers")
     .$type<number[]>()
     .notNull()
-    .default([8, 119, 1899, 337]),
+    .default([8, 119, 1899, 337, 1889]),
   customTastePrompt: text("custom_taste_prompt"),
   blockedGenres: jsonb("blocked_genres").$type<string[]>().notNull().default([]),
   blockedKeywords: jsonb("blocked_keywords").$type<string[]>().notNull().default([]),

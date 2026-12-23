@@ -571,10 +571,10 @@ function MediaDetailModalContent({
                 {loadingDetails
                   ? "Verificando catálogo en Colombia..."
                   : otherCoProviders.length > 0
-                    ? `No figura hoy en tus 4 suscripciones principales (en CO aparece en ${otherCoProviders
+                    ? `No figura hoy en tus suscripciones principales (en CO aparece en ${otherCoProviders
                         .map((p) => p.providerName)
                         .join(", ")}).`
-                    : "Actualmente no figura en suscripción activa indexada en Netflix, Prime Video, Max ni Disney+ Colombia."}
+                    : "Actualmente no figura en suscripción activa indexada en Netflix, Prime Video, Max, Disney+ ni Universal+ Colombia."}
               </p>
             )}
 

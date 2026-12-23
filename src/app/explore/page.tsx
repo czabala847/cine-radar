@@ -10,8 +10,8 @@ export default function ExplorePage() {
   return (
     <main className="mx-auto w-full max-w-6xl flex-1 space-y-8 px-4 py-6 sm:px-6 sm:py-8">
       <ColombiaCatalogExplorer
-        initialTitle="Explorador Unificado de tus 4 Plataformas"
-        initialSubtitle="Catálogo combinado de Netflix, Prime Video, Max y Disney+ en Colombia ordenado por % de afinidad contigo (ocultando vistas por defecto) + buscador universal."
+        initialTitle="Explorador Unificado de tus Plataformas"
+        initialSubtitle="Catálogo combinado de Netflix, Prime Video, Max, Disney+ y Universal+ en Colombia ordenado por % de afinidad contigo (ocultando vistas por defecto) + buscador universal."
         defaultSortBy="affinity.desc"
         autoFocusSearchDesktop
         onLibraryChanged={() => setRefreshSignal((n) => n + 1)}

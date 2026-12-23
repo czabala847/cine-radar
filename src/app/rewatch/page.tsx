@@ -168,7 +168,7 @@ export default function RewatchPage() {
             (priorizando tus{" "}
             <span className="text-amber-300">4.5★ – 5.0★</span> y las marcadas{" "}
             <span className="text-violet-300">Para repetir</span>) disponibles
-            hoy en Netflix, Prime Video, Max o Disney+ Colombia.
+            hoy en Netflix, Prime Video, Max, Disney+ o Universal+ Colombia.
           </p>
         </div>
 

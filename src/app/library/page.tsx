@@ -201,7 +201,7 @@ export default function LibraryPage() {
             <span>
               Tienes <strong>{watchlistCoCount}</strong> título(s) de tu{" "}
               <strong>Watchlist</strong> disponibles hoy mismo en Netflix, Prime
-              Video, Max o Disney+ Colombia.
+              Video, Max, Disney+ o Universal+ Colombia.
             </span>
           </div>
           <button

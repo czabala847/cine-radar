@@ -24,7 +24,7 @@ export function HomeDiscoveryHub() {
 
       <ColombiaCatalogExplorer
         initialTitle="Top Afinidad hoy en Colombia"
-        initialSubtitle="Catálogo combinado de Netflix, Prime Video, Max y Disney+ en Colombia ordenado por % de afinidad contigo y ocultando las que ya viste."
+        initialSubtitle="Catálogo combinado de Netflix, Prime Video, Max, Disney+ y Universal+ en Colombia ordenado por % de afinidad contigo y ocultando las que ya viste."
         defaultSortBy="affinity.desc"
         onLibraryChanged={notifyLibraryChange}
       />

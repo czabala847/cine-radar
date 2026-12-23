@@ -1,6 +1,6 @@
 export interface CoPlatformConfig {
   id: number;
-  slug: "netflix" | "prime" | "max" | "disney";
+  slug: "netflix" | "prime" | "max" | "disney" | "universal";
   name: string;
   shortName: string;
   logoPath: string;
@@ -54,6 +54,17 @@ export const COLOMBIA_STREAMING_PLATFORMS: CoPlatformConfig[] = [
     buildSearchUrl: (title) =>
       `https://www.disneyplus.com/search?q=${encodeURIComponent(title)}`,
   },
+  {
+    id: 1889,
+    slug: "universal",
+    name: "Universal+ (Amazon Channel)",
+    shortName: "Universal+",
+    logoPath: "/j3Q750FwRyIejO5MrNu25Kia57.png",
+    badgeClass: "bg-fuchsia-500/20 text-fuchsia-200 border-fuchsia-400/35",
+    activeRingClass: "border-fuchsia-400/70 bg-fuchsia-500/15 text-fuchsia-100",
+    buildSearchUrl: (title) =>
+      `https://www.primevideo.com/search/ref=atv_nb_sr?phrase=${encodeURIComponent(title)}`,
+  },
 ];
 
 export const DEFAULT_CO_PROVIDER_IDS = COLOMBIA_STREAMING_PLATFORMS.map(
@@ -64,7 +75,7 @@ const PLATFORM_MAP = new Map<number, CoPlatformConfig>(
   COLOMBIA_STREAMING_PLATFORMS.map((p) => [p.id, p])
 );
 
-// HBO Max Amazon Channel (1825) u otros canales pagos adicionales no son flatrate directo de las 4 suscripciones base
+// HBO Max Amazon Channel (1825) u otros canales pagos adicionales no son flatrate directo de las suscripciones base
 export function getCoPlatformById(id: number): CoPlatformConfig | undefined {
   return PLATFORM_MAP.get(id);
 }

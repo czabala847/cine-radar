@@ -13,6 +13,7 @@ import {
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
+import { COLOMBIA_STREAMING_PLATFORMS } from "@/lib/providers-co";
 
 const NAV_ITEMS = [
   {
@@ -130,18 +131,14 @@ export function AppNav() {
             <span className="h-2 w-2 rounded-full bg-emerald-400" title="Catálogo CO activo" />
           </div>
           <div className="flex flex-wrap gap-1 pt-0.5 text-[10px] font-medium">
-            <span className="rounded-md border border-red-500/25 bg-red-500/10 px-1.5 py-0.5 text-red-200">
-              Netflix
-            </span>
-            <span className="rounded-md border border-sky-400/25 bg-sky-500/10 px-1.5 py-0.5 text-sky-200">
-              Prime
-            </span>
-            <span className="rounded-md border border-indigo-400/25 bg-indigo-500/10 px-1.5 py-0.5 text-indigo-200">
-              Max
-            </span>
-            <span className="rounded-md border border-cyan-400/25 bg-cyan-500/10 px-1.5 py-0.5 text-cyan-200">
-              Disney+
-            </span>
+            {COLOMBIA_STREAMING_PLATFORMS.map((platform) => (
+              <span
+                key={platform.id}
+                className={`rounded-md border px-1.5 py-0.5 ${platform.badgeClass}`}
+              >
+                {platform.shortName}
+              </span>
+            ))}
           </div>
           <button
             type="button"

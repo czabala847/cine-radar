@@ -229,7 +229,7 @@ export function WatchlistCoSection({
                 Importa el `.zip` de tu cuenta de Letterboxd (incluye{" "}
                 `watchlist.csv`) o guarda películas y series con el botón{" "}
                 <span className="text-amber-300">Watchlist</span> para detectar
-                al instante cuáles están en Netflix, Prime, Max o Disney+ CO.
+                al instante cuáles están en Netflix, Prime, Max, Disney+ o Universal+ CO.
               </p>
             </div>
             <Link

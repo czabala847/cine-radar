@@ -444,7 +444,7 @@ export async function getOrSyncMediaDetails(
   const coRegion = raw["watch/providers"]?.results?.CO;
   const rawFlatrate = coRegion?.flatrate ?? [];
 
-  // Priorizamos y normalizamos las 4 plataformas principales de Colombia, conservando otros flatrate de CO como referencia
+  // Priorizamos y normalizamos las plataformas principales de Colombia, conservando otros flatrate de CO como referencia
   const coProviders: CoProviderEntry[] = rawFlatrate.map((p) => {
     const known = getCoPlatformById(p.provider_id);
     return {
